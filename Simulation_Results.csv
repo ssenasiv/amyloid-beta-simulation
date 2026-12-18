@@ -1,0 +1,4 @@
+Scenario,Production_Rate,Clearance_Coefficient,Steady_State,Half_Time,AUC,Threshold_Time,Maximum_Error,Maximum_Relative_Error,Classification
+Normal,1.0,0.1,10.0,6.931471805599452,910.0033355515163,,1.9046606070105554e-08,1.9101509170548375e-09,Normal / Homeostatic
+Reduced Clearance,1.0,0.05,20.0,13.862943611198904,1622.5596329683462,26.8,3.734516340614391e-08,1.8801658437143725e-09,Critical / Plaque Formation
+Increased Production,2.0,0.1,20.0,6.931471805599452,1810.007041785228,13.4,3.807116399912047e-08,1.906952060823729e-09,Critical / Plaque Formation
